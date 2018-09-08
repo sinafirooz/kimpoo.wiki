@@ -1,8 +1,8 @@
 Welcome to the kimpoo wiki!
 
-# apps
-## accounts
-## services
+* **apps**
+  * accounts
+  * services
 
 # To Do
 * **accounts**
