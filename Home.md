@@ -1,6 +1,6 @@
 Welcome to the kimpoo wiki!
 
-* **apps**
+# **apps**
   * accounts
   * services
 
