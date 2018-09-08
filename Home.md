@@ -11,6 +11,10 @@ Welcome to the kimpoo wiki!
     * search
 
 # To Do
+* **graphics**
+  * base.html
+  * header.html
+  * footer.html
 * **accounts**
   * add email confirmation page
   * add login page
