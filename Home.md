@@ -4,6 +4,7 @@ Welcome to the kimpoo wiki!
   * accounts
     * signup
     * signin
+    * editaccount
     * resetpassword
   * services
     * new
