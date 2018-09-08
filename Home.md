@@ -2,7 +2,12 @@ Welcome to the kimpoo wiki!
 
 # **apps**
   * accounts
+    * signup
+    * signin
+    * resetpassword
   * services
+  * new
+  * search
 
 # To Do
 * **accounts**
