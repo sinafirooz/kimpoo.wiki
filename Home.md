@@ -6,8 +6,8 @@ Welcome to the kimpoo wiki!
     * signin
     * resetpassword
   * services
-  * new
-  * search
+    * new
+    * search
 
 # To Do
 * **accounts**
