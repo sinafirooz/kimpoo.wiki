@@ -11,6 +11,8 @@ Welcome to the kimpoo wiki!
     * search
 
 # To Do
+* **general**
+  * add pipenv
 * **graphics**
   * base.html
   * header.html
