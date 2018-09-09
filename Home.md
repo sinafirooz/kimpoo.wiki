@@ -13,7 +13,7 @@ Welcome to the kimpoo wiki!
 # To Do
 * **general**
   * add pipenv
-* **graphics**
+* **visual**
   * base.html
   * header.html
   * footer.html
