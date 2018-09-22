@@ -14,6 +14,7 @@ Welcome to the kimpoo wiki!
 * **general**
   * add pipenv
   * separate templates foders fo different apps and populate them in templates folder
+  * setup Heroku
 * **visual**
   * base.html
   * header.html
