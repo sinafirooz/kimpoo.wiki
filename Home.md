@@ -13,6 +13,7 @@ Welcome to the kimpoo wiki!
 # To Do
 * **general**
   * add pipenv
+  * separate templates foders fo different apps and populate them in templates folder
 * **visual**
   * base.html
   * header.html
